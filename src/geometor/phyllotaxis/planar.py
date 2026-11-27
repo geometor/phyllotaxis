@@ -14,7 +14,7 @@ def get_node_points(
 ) -> list[spg.Point2D]:
     """Generate a single planar growth frame with `num_nodes` symbolic points.
 
-    Each node $i \\in [0, N-1]$ has radius $N - i$ and angle $i \\cdot \\text{sweep}$.
+    Each node :math:`i \\in [0, N-1]` has radius :math:`N - i` and angle :math:`i \\cdot \\text{sweep}`.
 
     Args:
         num_nodes: Number of primordia in the frame.
@@ -37,7 +37,7 @@ def get_node_points(
 def grow(
     steps: int, sweep: sp.Expr | float | None = None
 ) -> list[list[spg.Point2D]]:
-    """Grow planar frames from $0$ up to `steps - 1` nodes."""
+    """Grow planar frames from :math:`0` up to `steps - 1` nodes."""
     if sweep is None:
         sweep = sweep_phi()
     return [get_node_points(n, sweep) for n in range(steps)]
@@ -106,19 +106,19 @@ def vogel_points(
 ) -> list[dict[str, float | int | str]]:
     """Compute 2D apical meristem coordinates with radial acceleration, node growth, and life-cycle phases.
 
-    New primordia emerge at the center ($k_{\\text{eff}} = (N - 1) - i$) while older
+    New primordia emerge at the center (:math:`k_{\\text{eff}} = (N - 1) - i`) while older
     primordia are displaced radially as
-    $r = c\\sqrt{k_{\\text{eff}}}\\left(\\frac{k_{\\text{eff}} + 1}{K_0}\\right)^{a}$,
+    :math:`r = c\\sqrt{k_{\\text{eff}}}\\left(\\frac{k_{\\text{eff}} + 1}{K_0}\\right)^{a}`,
     and node size grows as
-    $s = s_0 + g\\sqrt{k_{\\text{eff}}}\\left(\\frac{k_{\\text{eff}} + 1}{K_0}\\right)^{1.15a}$.
+    :math:`s = s_0 + g\\sqrt{k_{\\text{eff}}}\\left(\\frac{k_{\\text{eff}} + 1}{K_0}\\right)^{1.15a}`.
 
     Args:
         num_nodes: Total number of primordia.
-        scale: Radial spread constant $c$.
+        scale: Radial spread constant :math:`c`.
         angle_rad: Divergence angle in radians.
-        base_size: Initial radius of a newly emerged primordium ($s_0$).
-        growth_factor: Rate $g$ at which primordium size scales as it moves outward.
-        radial_acceleration: Acceleration exponent $a \\ge 0$ controlling how much faster
+        base_size: Initial radius of a newly emerged primordium (:math:`s_0`).
+        growth_factor: Rate :math:`g` at which primordium size scales as it moves outward.
+        radial_acceleration: Acceleration exponent :math:`a \\ge 0` controlling how much faster
             older outer nodes move and expand compared to young inner primordia.
         leaf_span: Characteristic Fibonacci cohort span for meristem life-cycle phases.
 
@@ -162,14 +162,14 @@ def vogel_points(
 def find_parastichies(
     num_nodes: int, families: tuple[int, ...] = (5, 8, 13, 21)
 ) -> dict[int, list[list[int]]]:
-    """Group node indices into parastichy spiral chains for each modulo family $m \\in \\text{families}$.
+    """Group node indices into parastichy spiral chains for each modulo family :math:`m \\in \\text{families}`.
 
     Args:
         num_nodes: Total number of nodes.
         families: Parastichy numbers (typically consecutive Fibonacci numbers).
 
     Returns:
-        Mapping from family number $m$ to a list of $m$ index chains `[r, r+m, r+2m, ...]`.
+        Mapping from family number :math:`m` to a list of :math:`m` index chains `[r, r+m, r+2m, ...]`.
     """
     parastichies: dict[int, list[list[int]]] = {}
     for m in families:
@@ -191,15 +191,15 @@ def analyze_parastichy_curves(
 
     Demonstrates that the two primary closest-neighbor curve families wind in opposite
     directions (CW vs CCW) and always form a consecutive pair of Fibonacci numbers
-    $(F_m, F_{m+1})$ within each radial zone between curve bends.
+    :math:`(F_m, F_{m+1})` within each radial zone between curve bends.
 
     Args:
         nodes: List of node dictionaries from :func:`vogel_points`.
-        num_nearest: Number of closest inner nodes connected per node ($1 \\le k \\le 4$).
+        num_nearest: Number of closest inner nodes connected per node (:math:`1 \\le k \\le 4`).
 
     Returns:
         Dictionary containing:
-        - ``outer_counts``: Curve count $\\Delta$, winding direction (``"CW"`` or ``"CCW"``),
+        - ``outer_counts``: Curve count :math:`\\Delta`, winding direction (``"CW"`` or ``"CCW"``),
           and Fibonacci status for each rank at the outer rim.
         - ``opposing_pair``: Tuple ``(cw_count, ccw_count)`` of the two primary opposing
           spiral families in the outer zone.

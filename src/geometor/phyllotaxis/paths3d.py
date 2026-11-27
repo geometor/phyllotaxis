@@ -119,9 +119,9 @@ def compute_node_path(
     generation: int,
     config: MeristemConfig,
 ) -> tuple[list[Vec3], Vec3, Vec3, Vec3]:
-    """Evaluate a node's 3D trajectory $\\gamma(s)$ for $s \\in [0, \\text{age}]$ from `origin`.
+    """Evaluate a node's 3D trajectory :math:`\\gamma(s)` for :math:`s \\in [0, \\text{age}]` from `origin`.
 
-    At $s = 0$, $\\gamma(0) = \\text{origin}$. As $s \\to \\text{age}$, the path advances
+    At :math:`s = 0`, :math:`\\gamma(0) = \\text{origin}`. As :math:`s \\to \\text{age}`, the path advances
     outward along `radial_dir` and lifts/curves along `parent_tangent` with optional
     helical twist around `binormal_dir`.
 
@@ -130,8 +130,8 @@ def compute_node_path(
         parent_tangent: Unit tangent of the parent meristem at `origin`.
         radial_dir: Unit radial outward vector at the node's divergence angle.
         binormal_dir: Unit binormal vector perpendicular to `parent_tangent` and `radial_dir`.
-        age: Plastochron age ($t - t_{\\text{birth}} \\ge 0$) of the node.
-        generation: Branching depth ($1$ = primary lateral node, $2$ = secondary, etc.).
+        age: Plastochron age (:math:`t - t_{\\text{birth}} \\ge 0`) of the node.
+        generation: Branching depth (:math:`1` = primary lateral node, :math:`2` = secondary, etc.).
         config: Propagation parameters.
 
     Returns:
@@ -193,9 +193,9 @@ def propagate_3d(
 ) -> list[MeristemNode]:
     """Propagate a 3D phyllotaxic meristem system for `steps` plastochrons.
 
-    Node `0` is the primary apical meristem growing along $+Z$. At each step $t$,
+    Node `0` is the primary apical meristem growing along :math:`+Z`. At each step :math:`t`,
     active meristems grow along their paths and emit new lateral child nodes at
-    the divergence angle $\\Phi$ around their local tangent frame.
+    the divergence angle :math:`\\Phi` around their local tangent frame.
 
     Args:
         steps: Number of plastochron steps to simulate.

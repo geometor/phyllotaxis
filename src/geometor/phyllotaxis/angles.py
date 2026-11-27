@@ -16,22 +16,22 @@ GOLDEN_ANGLE_DEG: float = GOLDEN_SWEEP_SHORT_DEG
 
 
 def sweep_phi() -> sp.Expr:
-    """Return the exact symbolic short golden sweep $2\\pi(1 - 1/\\phi) = 2\\pi / \\phi^2$."""
+    """Return the exact symbolic short golden sweep :math:`2\\pi(1 - 1/\\phi) = 2\\pi / \\phi^2`."""
     return 2 * sp.pi - (2 * sp.pi / PHI)
 
 
 def sweep_phi_short() -> sp.Expr:
-    """Return the exact symbolic short golden sweep $2\\pi / \\phi^2 \\approx 137.507764^\\circ$."""
+    """Return the exact symbolic short golden sweep :math:`2\\pi / \\phi^2 \\approx 137.507764^\\circ`."""
     return sp.simplify(2 * sp.pi / (PHI**2))
 
 
 def sweep_phi_long() -> sp.Expr:
-    """Return the exact symbolic long golden sweep $2\\pi / \\phi \\approx 222.492236^\\circ$."""
+    """Return the exact symbolic long golden sweep :math:`2\\pi / \\phi \\approx 222.492236^\\circ`."""
     return 2 * sp.pi / PHI
 
 
 def sweep_phi_power(k: int = 2) -> sp.Expr:
-    """Return the $k$-th golden section sweep $2\\pi / \\phi^k$ ($k=1$: Long, $k=2$: Short)."""
+    """Return the :math:`k`-th golden section sweep :math:`2\\pi / \\phi^k` (:math:`k=1`: Long, :math:`k=2`: Short)."""
     if k < 1:
         raise ValueError("Power k must be >= 1.")
     return sp.simplify(2 * sp.pi / (PHI**k))
@@ -43,7 +43,7 @@ def sweep_phi_factor(
     *,
     long_sweep: bool = False,
 ) -> sp.Expr:
-    """Return a rational factor $(\\text{numerator}/\\text{denominator})$ of the short or long golden sweep."""
+    """Return a rational factor :math:`(\\text{numerator}/\\text{denominator})` of the short or long golden sweep."""
     if denominator == 0:
         raise ValueError("Denominator must be non-zero.")
     base = sweep_phi_long() if long_sweep else sweep_phi_short()
@@ -51,7 +51,7 @@ def sweep_phi_factor(
 
 
 def golden_sweep_presets() -> list[dict[str, str | float]]:
-    """Return a catalog of short/long golden sweeps, $\\phi^{-k}$ powers, and rational sweep factors."""
+    """Return a catalog of short/long golden sweeps, :math:`\\phi^{-k}` powers, and rational sweep factors."""
     short_deg = GOLDEN_SWEEP_SHORT_DEG
     long_deg = GOLDEN_SWEEP_LONG_DEG
     phi_f = float(PHI)
@@ -74,19 +74,19 @@ def golden_sweep_presets() -> list[dict[str, str | float]]:
 
 
 def sweep_rational(n: int, m: int) -> sp.Expr:
-    """Return a rational divergence angle $2\\pi(1 - n/m)$ from two integers."""
+    """Return a rational divergence angle :math:`2\\pi(1 - n/m)` from two integers."""
     if m == 0:
         raise ValueError("Denominator m must be non-zero.")
     return 2 * sp.pi - (2 * sp.pi * sp.Rational(n, m))
 
 
 def sweep_lucas() -> sp.Expr:
-    """Return the exact symbolic Lucas divergence angle $2\\pi / (3 + 1/\\phi) \\approx 99.5^\\circ$."""
+    """Return the exact symbolic Lucas divergence angle :math:`2\\pi / (3 + 1/\\phi) \\approx 99.5^\\circ`."""
     return 2 * sp.pi / (sp.S(3) + 1 / PHI)
 
 
 def fibonacci(n: int) -> int:
-    """Return the $n$-th Fibonacci number ($F_0 = 0, F_1 = 1$)."""
+    """Return the :math:`n`-th Fibonacci number (:math:`F_0 = 0, F_1 = 1`)."""
     if n < 0:
         raise ValueError("n must be non-negative.")
     a, b = 0, 1
@@ -96,10 +96,10 @@ def fibonacci(n: int) -> int:
 
 
 def fibonacci_convergents(count: int = 8) -> list[tuple[int, int, float]]:
-    """Return consecutive Fibonacci rational approximations $(F_k, F_{k+2}, \\text{degrees})$.
+    """Return consecutive Fibonacci rational approximations :math:`(F_k, F_{k+2}, \\text{degrees})`.
 
     Args:
-        count: Number of convergent pairs to generate starting from $(1, 2)$.
+        count: Number of convergent pairs to generate starting from :math:`(1, 2)`.
 
     Returns:
         List of tuples `(numerator, denominator, angle_degrees)`.

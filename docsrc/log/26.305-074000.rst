@@ -12,6 +12,6 @@ Revitalized ``geometor.phyllotaxis`` with custom Sphinx templates (``demo_2d.htm
 Highlights
 ----------
 
-- **2D Apical Meristem & Zoetrope Studio** (:doc:`/demos/meristem_2d`): Real-time outward growth from the center ($r = c\sqrt{k_{\text{eff}}}$), Fibonacci rational convergent scrubbing ($F_n/F_{n+2}$), $(8, 13)$ parastichy spiral overlays, dot/ring/wedge morphologies, and $137.5078^\circ$ stroboscopic zoetrope phase rotation.
-- **3D Node-as-Path & Recursive Meristem Studio** (:doc:`/demos/propagation_3d`): Each node originates on its parent meristem's axis and propagates outward along a 3D trajectory $\gamma_i(\tau)$, carrying an orthonormal frame $(\hat{\mathbf{T}}, \hat{\mathbf{N}}, \hat{\mathbf{B}})$ so any node tip can mature into a secondary or tertiary child meristem.
+- **2D Apical Meristem & Zoetrope Studio** (:doc:`/demos/meristem_2d`): Real-time outward growth from the center (:math:`r = c\sqrt{k_{\text{eff}}}`), Fibonacci rational convergent scrubbing (:math:`F_n/F_{n+2}`), :math:`(8, 13)` parastichy spiral overlays, dot/ring/wedge morphologies, and :math:`137.5078^\circ` stroboscopic zoetrope phase rotation.
+- **3D Node-as-Path & Recursive Meristem Studio** (:doc:`/demos/propagation_3d`): Each node originates on its parent meristem's axis and propagates outward along a 3D trajectory :math:`\gamma_i(\tau)`, carrying an orthonormal frame :math:`(\hat{\mathbf{T}}, \hat{\mathbf{N}}, \hat{\mathbf{B}})` so any node tip can mature into a secondary or tertiary child meristem.
 - **Modular Python Engine**: Implemented :class:`~geometor.phyllotaxis.Phyllotaxis`, :class:`~geometor.phyllotaxis.MeristemNode`, and :class:`~geometor.phyllotaxis.MeristemConfig` with full unit test coverage.
