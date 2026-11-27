@@ -102,7 +102,7 @@
         <p><em>2026-11-03</em></p>
         <ul class="simple">
         <li><p>Removed legacy <cite>fastGrowthSteps</cite> height slowdown on the 3D apical meristem so the primary shoot climbs continuously with basal internode elongation.</p></li>
-        <li><p>Scaled 3D lateral branch curvature (<cite>pathArch</cite>) with branch reach and normalized progress $u^2$ so lower branches do not overtake the apical meristem.</p></li>
+        <li><p>Scaled 3D lateral branch curvature (<cite>pathArch</cite>) with branch reach and normalized progress <span class="math notranslate nohighlight">\(u^2\)</span> so lower branches do not overtake the apical meristem.</p></li>
         <li><p>Added climbing camera orbit target tracking, <cite>Center (0)</cite> camera framing, and live <cite>Meristem Height</cite> HUD telemetry in the 3D studio.</p></li>
         </ul>
         </section>
@@ -112,7 +112,7 @@
         <ul class="simple">
         <li><p>Modernized package structure (<cite>pyproject.toml</cite>, <cite>README.rst</cite>, <cite>GEMINI.md</cite>) and registered <cite>geometor-phyllotaxis</cite> in the root <cite>uv</cite> workspace.</p></li>
         <li><p>Implemented modular Mixin architecture (<cite>AnglesMixin</cite>, <cite>PlanarMixin</cite>, <cite>Propagation3DMixin</cite>, <cite>ModelBuilderMixin</cite>, <cite>Phyllotaxis</cite>).</p></li>
-        <li><p>Added radial acceleration ($a$), node growth factor ($g$), and meristem production life cycle phases (<cite>leaf</cite>, <cite>petal</cite>, <cite>floret</cite>, <cite>bud</cite>) to <cite>vogel_points</cite> and <cite>classify_meristem_phase</cite>.</p></li>
+        <li><p>Added radial acceleration (<span class="math notranslate nohighlight">\(a\)</span>), node growth factor (<span class="math notranslate nohighlight">\(g\)</span>), and meristem production life cycle phases (<cite>leaf</cite>, <cite>petal</cite>, <cite>floret</cite>, <cite>bud</cite>) to <cite>vogel_points</cite> and <cite>classify_meristem_phase</cite>.</p></li>
         <li><p>Added parastichy curve counting, opposing winding chirality verification, and concentric radial bend zone analysis (<cite>analyze_parastichy_curves</cite>).</p></li>
         <li><p>Added 3D Node-as-Path and recursive multi-generation meristem engine (<cite>MeristemNode</cite>, <cite>MeristemConfig</cite>, <cite>propagate_3d</cite>).</p></li>
         <li><p>Integrated custom Sphinx templates (<cite>demo_2d.html</cite>, <cite>demo_3d.html</cite>) and interactive 2D/3D web laboratories in <cite>docsrc/</cite> with pan/zoom, non-scaling Explorer Points and ~1px connectors, closest-neighbor intersection detection, perimeter Fibonacci curve numbering, and fullscreen theater presets.</p></li>
@@ -223,6 +223,8 @@
   <script src="_static/js/collection_controls.js?v=b6b5297a"></script>
   <script src="_static/js/collection_directory.js?v=0928c9d3"></script>
   <script src="_static/js/geometor_interactive.js?v=219c1955"></script>
+  <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
+  <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
   <script src="_static/js/search_highlight.js"></script>
 
 </body>
