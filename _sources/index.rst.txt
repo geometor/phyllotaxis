@@ -38,7 +38,6 @@ Apparatus & Guides
    mission/index
    demos/index
    usage/index
-   refs/index
    log/index
    modules/index
    todos/index

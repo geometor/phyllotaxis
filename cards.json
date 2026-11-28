@@ -1,0 +1,251 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "geometor",
+    "org_name": "GEOMETOR",
+    "repo": "phyllotaxis",
+    "repo_name": "phyllotaxis",
+    "title": "Phyllotaxis",
+    "base_url": "https://geometor.github.io/phyllotaxis",
+    "github_url": "https://github.com/geometor/phyllotaxis",
+    "emblem": "https://geometor.github.io/phyllotaxis/_static/medallion.svg"
+  },
+  "cards": {
+    "changelog": {
+      "id": "changelog",
+      "docname": "changelog",
+      "type": "article",
+      "title": "changelog",
+      "url": "https://geometor.github.io/phyllotaxis/changelog.html",
+      "description": "Aligned videos/STUDIO.md project overlay and videos/unfolding/ motion and YouTube specifications with the unified photon_platform.studio 1440p QHD pipeline.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/phyllotaxis/_static/medallion.svg",
+      "image_alt": "changelog"
+    },
+    "demos/index": {
+      "id": "demos/index",
+      "docname": "demos/index",
+      "type": "article",
+      "title": "demos",
+      "url": "https://geometor.github.io/phyllotaxis/demos/",
+      "description": "Interactive web laboratories embedded directly inside the GEOMETOR • phyllotaxis documentation environment.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/phyllotaxis/_static/medallion.svg",
+      "image_alt": "demos"
+    },
+    "demos/meristem_2d": {
+      "id": "demos/meristem_2d",
+      "docname": "demos/meristem_2d",
+      "type": "article",
+      "title": "2D Apical Meristem & Zoetrope Studio",
+      "url": "https://geometor.github.io/phyllotaxis/demos/meristem_2d.html",
+      "description": "New primordia emerge at the apical meristem center at the divergence angle \\alpha while existing primordia accelerate radially outward and expand in size as plastochron age k_{\\text{eff}} = (N - 1) - i increases:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/phyllotaxis/_static/medallion.svg",
+      "image_alt": "2D Apical Meristem & Zoetrope Studio"
+    },
+    "demos/propagation_3d": {
+      "id": "demos/propagation_3d",
+      "docname": "demos/propagation_3d",
+      "type": "article",
+      "title": "3D Node-as-Path & Recursive Meristems",
+      "url": "https://geometor.github.io/phyllotaxis/demos/propagation_3d.html",
+      "description": "In 3D phyllotaxic propagation, every node is a growing trajectory from its origin on the parent stem—and may itself act as a child meristem:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/phyllotaxis/_static/medallion.svg",
+      "image_alt": "3D Node-as-Path & Recursive Meristems"
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "Phyllotaxis",
+      "url": "https://geometor.github.io/phyllotaxis/",
+      "description": "geometor.phyllotaxis is the botanical morphogenesis studio of the interconnected GEOMETOR semantic digital archive. It investigates the mathematical and physical principles of plant architecture—from planar Vogel capitula to recursive 3D…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/phyllotaxis/_static/medallion.svg",
+      "image": "https://geometor.github.io/phyllotaxis/_static/medallion.svg",
+      "image_alt": "Phyllotaxis Medallion"
+    },
+    "log/22.356-153850": {
+      "id": "log/22.356-153850",
+      "docname": "log/22.356-153850",
+      "type": "log",
+      "title": "Welcome to the GEOMETOR phyllotaxis project",
+      "url": "https://geometor.github.io/phyllotaxis/log/22.356-153850.html",
+      "description": "First log entry initializing geometor.phyllotaxis.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/phyllotaxis/_static/medallion.svg",
+      "image_alt": "Welcome to the GEOMETOR phyllotaxis project",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "22.356-153850",
+        "tags": [
+          "phyllotaxis"
+        ],
+        "categories": [
+          "status"
+        ]
+      }
+    },
+    "log/26.305-074000": {
+      "id": "log/26.305-074000",
+      "docname": "log/26.305-074000",
+      "type": "log",
+      "title": "Interactive 2D/3D Studios & Recursive Meristem Path Propagation",
+      "url": "https://geometor.github.io/phyllotaxis/log/26.305-074000.html",
+      "description": "Revitalized geometor.phyllotaxis with custom Sphinx templates (demo_2d.html and demo_3d.html) that embed live 2D HTML5 Canvas and 3D Three.js WebGL laboratories directly into the documentation environment, alongside a modular Python 3.13…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/phyllotaxis/_static/medallion.svg",
+      "image_alt": "Interactive 2D/3D Studios & Recursive Meristem Path Propagation",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.305-074000",
+        "tags": [
+          "phyllotaxis",
+          "meristem",
+          "threejs",
+          "canvas",
+          "parastichy"
+        ],
+        "categories": [
+          "interface",
+          "3d",
+          "architecture"
+        ]
+      }
+    },
+    "log/index": {
+      "id": "log/index",
+      "docname": "log/index",
+      "type": "article",
+      "title": "log",
+      "url": "https://geometor.github.io/phyllotaxis/log/",
+      "description": "Chronological development and research log for geometor.phyllotaxis.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/phyllotaxis/_static/medallion.svg",
+      "image_alt": "log"
+    },
+    "mission/index": {
+      "id": "mission/index",
+      "docname": "mission/index",
+      "type": "article",
+      "title": "mission",
+      "url": "https://geometor.github.io/phyllotaxis/mission/",
+      "description": "geometor.phyllotaxis explores constructive and dynamic models of botanical growth grounded in the divine proportion \\phi = \\frac{1 + \\sqrt{5}}{2}.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/phyllotaxis/_static/medallion.svg",
+      "image_alt": "mission"
+    },
+    "modules/api/geometor/phyllotaxis/__main__/index": {
+      "id": "modules/api/geometor/phyllotaxis/__main__/index",
+      "docname": "modules/api/geometor/phyllotaxis/__main__/index",
+      "type": "article",
+      "title": "geometor.phyllotaxis.__main__",
+      "url": "https://geometor.github.io/phyllotaxis/modules/api/geometor/phyllotaxis/__main__/",
+      "description": "CLI entry point for geometor.phyllotaxis.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/phyllotaxis/_static/medallion.svg",
+      "image_alt": "geometor.phyllotaxis.__main__"
+    },
+    "modules/api/geometor/phyllotaxis/angles/index": {
+      "id": "modules/api/geometor/phyllotaxis/angles/index",
+      "docname": "modules/api/geometor/phyllotaxis/angles/index",
+      "type": "article",
+      "title": "geometor.phyllotaxis.angles",
+      "url": "https://geometor.github.io/phyllotaxis/modules/api/geometor/phyllotaxis/angles/",
+      "description": "Divergence angle calculations and Fibonacci rational approximations.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/phyllotaxis/_static/medallion.svg",
+      "image_alt": "geometor.phyllotaxis.angles"
+    },
+    "modules/api/geometor/phyllotaxis/builder/index": {
+      "id": "modules/api/geometor/phyllotaxis/builder/index",
+      "docname": "modules/api/geometor/phyllotaxis/builder/index",
+      "type": "article",
+      "title": "geometor.phyllotaxis.builder",
+      "url": "https://geometor.github.io/phyllotaxis/modules/api/geometor/phyllotaxis/builder/",
+      "description": "Integration with geometor.model.Model for exact symbolic constructions.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/phyllotaxis/_static/medallion.svg",
+      "image_alt": "geometor.phyllotaxis.builder"
+    },
+    "modules/api/geometor/phyllotaxis/paths3d/index": {
+      "id": "modules/api/geometor/phyllotaxis/paths3d/index",
+      "docname": "modules/api/geometor/phyllotaxis/paths3d/index",
+      "type": "article",
+      "title": "geometor.phyllotaxis.paths3d",
+      "url": "https://geometor.github.io/phyllotaxis/modules/api/geometor/phyllotaxis/paths3d/",
+      "description": "3D phyllotaxic propagation where each node is a growing path and may be a meristem.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/phyllotaxis/_static/medallion.svg",
+      "image_alt": "geometor.phyllotaxis.paths3d"
+    },
+    "modules/api/geometor/phyllotaxis/phyllotaxis/index": {
+      "id": "modules/api/geometor/phyllotaxis/phyllotaxis/index",
+      "docname": "modules/api/geometor/phyllotaxis/phyllotaxis/index",
+      "type": "article",
+      "title": "geometor.phyllotaxis.phyllotaxis",
+      "url": "https://geometor.github.io/phyllotaxis/modules/api/geometor/phyllotaxis/phyllotaxis/",
+      "description": "Main Phyllotaxis class composed from modular mixins.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/phyllotaxis/_static/medallion.svg",
+      "image_alt": "geometor.phyllotaxis.phyllotaxis"
+    },
+    "modules/api/geometor/phyllotaxis/planar/index": {
+      "id": "modules/api/geometor/phyllotaxis/planar/index",
+      "docname": "modules/api/geometor/phyllotaxis/planar/index",
+      "type": "article",
+      "title": "geometor.phyllotaxis.planar",
+      "url": "https://geometor.github.io/phyllotaxis/modules/api/geometor/phyllotaxis/planar/",
+      "description": "Planar 2D phyllotaxic growth, Vogel packing, and parastichy analysis.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/phyllotaxis/_static/medallion.svg",
+      "image_alt": "geometor.phyllotaxis.planar"
+    },
+    "modules/api/index": {
+      "id": "modules/api/index",
+      "docname": "modules/api/index",
+      "type": "article",
+      "title": "API Reference",
+      "url": "https://geometor.github.io/phyllotaxis/modules/api/",
+      "description": "This page contains auto-generated API reference documentation 1.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/phyllotaxis/_static/medallion.svg",
+      "image_alt": "API Reference"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "modules",
+      "url": "https://geometor.github.io/phyllotaxis/modules/",
+      "description": "Symbolic modeling, 2D planar analysis, and 3D recursive meristem path propagation.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/phyllotaxis/_static/medallion.svg",
+      "image_alt": "modules"
+    },
+    "todos/index": {
+      "id": "todos/index",
+      "docname": "todos/index",
+      "type": "article",
+      "title": "todos",
+      "url": "https://geometor.github.io/phyllotaxis/todos/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/phyllotaxis/_static/medallion.svg",
+      "image_alt": "todos"
+    },
+    "usage/index": {
+      "id": "usage/index",
+      "docname": "usage/index",
+      "type": "article",
+      "title": "usage",
+      "url": "https://geometor.github.io/phyllotaxis/usage/",
+      "description": "Use propagate_3d() and MeristemConfig to generate multi-generation 3D meristem trees in Python:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/phyllotaxis/_static/medallion.svg",
+      "image_alt": "usage"
+    }
+  },
+  "labels": {}
+}
