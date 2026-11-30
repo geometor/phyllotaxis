@@ -32,3 +32,4 @@ videos/**/*_work/
 videos/**/_*_concat.txt
 videos/**/clips_*.txt
 .venv/
+docsrc/_static/social/*.png.sha
